@@ -1,4 +1,4 @@
-/* O lide · banco de perguntas (60, 15 por eixo). Gerado a partir das fontes em olide/fonte. */
+/* O lide · banco de perguntas (80, 20 por eixo). Casos de 17 a 28/11/2026; ampliado em 02/12/2026 (PA12 a ED15 e PA16 a ED20). */
 var EIXOS = {
  "pauta": "Pauta e ângulo",
  "apuracao": "Apuração e contraditório",
@@ -1204,5 +1204,408 @@ var BANCO = [
    "Monte a capa do Bairro a bairro desse sábado com três notícias da lista: qual seria a manchete, qual levaria foto e qual ficaria só como chamada?"
   ],
   "base": "Aula 7: diagramação e hierarquia visual. Aula 6: o título diz o fato; todo número tem dono e tem janela. Stancki, Entranhas da imprensa: notícia e reportagem."
+ },
+ {
+  "id": "PA16",
+  "eixo": "pauta",
+  "casoId": "reajuste",
+  "caso": "O reajuste que não repõe a inflação",
+  "fonte": "Folha de S.Paulo, segunda-feira, 23/11/2026, Economia, p. A14 (chamada na capa)",
+  "contexto": [
+   "A Folha publicou na segunda-feira, 23 de novembro, que o governo Lula reservou R$ 8,8 bilhões na proposta de Orçamento de 2027 para reajustar o salário dos servidores do Poder Executivo federal. Segundo o jornal, o valor não basta para repor a inflação de todo o funcionalismo, como Lula prometeu em campanha.",
+   "A conta do jornal: R$ 8,8 bilhões equivalem a uma correção de menos de 3% sobre a folha de 2026. A Secretaria de Política Econômica do Ministério da Fazenda projeta que o INPC (o índice de inflação das famílias que ganham até cinco salários mínimos, muito usado em negociação salarial) feche este ano em 5,1%.",
+   "Duas pessoas do governo com conhecimento do assunto reconheceram à Folha, sob reserva (sem dar o nome), que a verba pode não cobrir um reajuste igual para todos pela inflação. Representantes das categorias também veem risco de perda real. Em nota, o Ministério da Gestão disse que o Orçamento é uma “peça autorizativa” e que os gastos serão direcionados em 2027.",
+   "É um assunto federal. Mas a Prefeitura de Campinas também tem milhares de servidores, uma data-base de reajuste e um projeto de Orçamento municipal para 2027, que passa pela Câmara Municipal no fim do ano."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Transforme o assunto numa pauta sobre os servidores da Prefeitura de Campinas para o Bairro a bairro. Qual é a pergunta que a sua matéria responde? Escreva o “por que agora” em uma linha, com data ou número.",
+   "Que documentos você consultaria para saber quanto a Prefeitura reservou para salários em 2027 e quanto isso representa de reajuste? Diga onde eles estão.",
+   "Liste quatro fontes e classifique cada uma como oficial, oficiosa, independente ou personagem. Quem, na matéria da Folha, é fonte oficiosa, e por que o jornal pôde usá-la?"
+  ],
+  "base": "Aula 2: anatomia de uma pauta. Aula 3: por que agora e dados públicos (Orçamento, Diário Oficial, Câmara Municipal). Lage, A reportagem: fontes oficiais, oficiosas e independentes."
+ },
+ {
+  "id": "PA17",
+  "eixo": "pauta",
+  "casoId": "aluguel",
+  "caso": "A rua que perdeu o posto: aluguel de loja",
+  "fonte": "O Estado de S. Paulo, segunda-feira, 23/11/2026, Economia & Negócios, p. B8 (foto na capa)",
+  "contexto": [
+   "O Estadão publicou na segunda-feira, 23 de novembro, com foto na capa, que a Avenida Paulista tomou da Rua Oscar Freire, nos Jardins, a liderança no preço máximo pedido para alugar lojas em São Paulo.",
+   "Segundo a consultoria imobiliária Cushman & Wakefield, no primeiro trimestre de 2026 a mediana dos preços máximos pedidos para alugar lojas foi de R$ 565,70 por metro quadrado na Paulista, 12,4% acima dos R$ 503,40 da Oscar Freire. No segundo trimestre: R$ 516,20 na Paulista e R$ 472,60 na Oscar Freire. Em 2025, os preços pedidos caíram cerca de 20% nos principais eixos comerciais de São Paulo e do Rio; na Oscar Freire, quase 30%.",
+   "Outra empresa, a Seed Digital, que conta visitantes com sensores e inteligência artificial, mediu o fluxo nas lojas: no primeiro semestre, mais 0,7% na Paulista e menos 12,5% na Oscar Freire; em setembro, mais 9,1% na Paulista e menos 19,3% na Oscar Freire, na comparação com o ano anterior.",
+   "Especialistas ouvidos atribuem a mudança à chegada de grandes redes à Paulista, ao fechamento da avenida para carros aos domingos e à volta do trabalho presencial; e, na Oscar Freire, à mudança das grifes de luxo para os shoppings, ao comércio eletrônico, à segurança e ao trânsito."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Proponha uma pauta equivalente em Campinas: que ruas, avenidas ou centros comerciais você compararia, e qual é a pergunta que a matéria responde?",
+   "O número do Estadão é o preço PEDIDO, não o preço fechado no contrato. Que diferença isso faz, e onde você buscaria dados de aluguel comercial e de lojas abertas e fechadas em Campinas?",
+   "Liste quatro fontes, classifique cada uma (oficial, oficiosa, independente, personagem) e diga qual seria o personagem da sua matéria, com nome da função e lugar."
+  ],
+  "base": "Aula 2: anatomia de uma pauta. Aula 3: dados públicos. Aula 6: todo número tem dono e tem janela (ele mede o quê, exatamente?). Lage, A reportagem: tipos de fonte."
+ },
+ {
+  "id": "PA18",
+  "eixo": "pauta",
+  "casoId": "chuvas",
+  "caso": "Dez mortes em um mês de chuva",
+  "fonte": "O Estado de S. Paulo, quarta-feira, 25/11/2026, Metrópole, p. A16 (chamada na capa)",
+  "contexto": [
+   "O Estadão publicou na quarta-feira, 25 de novembro, que o Estado de São Paulo registrou dez mortes em ocorrências relacionadas às chuvas em um mês, entre 24 de outubro e 23 de novembro. O levantamento é da Defesa Civil estadual. No ano, são 30 mortes associadas aos temporais.",
+   "As dez mortes do mês, segundo a reportagem: duas pessoas atingidas por raio perto de uma árvore em Ourinhos (24/10); duas mulheres arrastadas pela correnteza ao atravessar um córrego no bairro Casa Branca, em Jundiaí (25/10); uma mulher de 30 anos cujo carro foi levado pela água em Pinhalzinho (26/10); duas pessoas num desabamento na capital (2/11); um pescador de 50 anos afogado após um acidente entre dois barcos no Rio Dourado, em Lins (8/11); uma pessoa numa enxurrada na capital (11/11); e uma mulher arrastada pela correnteza ao atravessar a ponte de acesso ao bairro Casanga, em Ubatuba (23/11).",
+   "O período coincide com a intensificação do El Niño. O boletim do Painel El Niño, de instituições como o Inpe e o Inmet, indica maior chance de chuva acima da média em partes do Sudeste até janeiro de 2027. Na capital, novembro já tinha 158,4 mm de chuva, 19% acima da média do mês."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Faça a pauta de Campinas para o Bairro a bairro a partir desse levantamento estadual. Qual é a pergunta que a sua matéria responde? Escreva o “por que agora” com data ou número.",
+   "Onde estão os dados de áreas de risco, alagamentos e ocorrências de chuva em Campinas? Diga o documento ou o sistema, quem o produz e o recorte que você pediria.",
+   "Pense no personagem: quem, num bairro de Campinas perto de córrego ou encosta, contaria a história? Liste também as outras fontes, classificadas como oficial, oficiosa ou independente.",
+   "Faça a pauta fotográfica: onde e quando fotografar para que a foto informe o risco, e não seja só uma rua alagada qualquer."
+  ],
+  "base": "Aula 2: anatomia de uma pauta. Aula 3: por que agora e dados públicos. Aula 5: pauta fotográfica, a foto como informação. Lage, A reportagem: tipos de fonte."
+ },
+ {
+  "id": "PA19",
+  "eixo": "pauta",
+  "casoId": "censo",
+  "caso": "Censo da Educação Superior: a maioria que ainda é minoria",
+  "fonte": "Folha de S.Paulo, sexta-feira, 27/11/2026, Cotidiano, p. A43 (chamada na capa), e O Estado de S. Paulo, sexta-feira, 27/11/2026, p. A16 e A17",
+  "contexto": [
+   "Folha e Estadão publicaram na sexta-feira, 27 de novembro, os resultados do Censo da Educação Superior, feito pelo Inep, órgão do Ministério da Educação. O país bateu recorde: 10,6 milhões de estudantes de graduação. A maioria (51,5%) está em cursos a distância, mas o presencial voltou a ganhar alunos depois de nove anos de queda. O número de cursos a distância caiu pela primeira vez: de 11.297 em 2024 para 11.205 em 2025 (menos 1%).",
+   "Pela primeira vez, os estudantes que se autodeclaram pretos, pardos ou indígenas são maioria nas universidades federais: 658,9 mil de cerca de 1,3 milhão, ou 50,1%. Em 2013, eram 22,5%. Mas, segundo a Folha, a fatia de pretos e pardos nas federais ainda está abaixo da proporção na população: o último Censo do IBGE mostrou que 55,5% dos brasileiros se declaram pretos ou pardos.",
+   "Em maio do ano passado, o governo apertou as regras do ensino a distância, criou os cursos semipresenciais e proibiu o EaD em medicina, direito, odontologia, enfermagem e psicologia."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Proponha uma pauta sobre o ensino superior em Campinas com os dados do Censo (pense nas universidades e faculdades da cidade, públicas e privadas). Qual é a pergunta que a matéria responde?",
+   "Onde estão os dados por instituição? Diga quem os produz e que recorte você pediria (instituição, curso, modalidade, cor ou raça, ano).",
+   "Liste quatro fontes e classifique cada uma como oficial, oficiosa, independente ou personagem. Por que a avaliação do Semesp, sindicato das mantenedoras de faculdades privadas, precisa ser identificada como de parte interessada?"
+  ],
+  "base": "Aula 2: anatomia de uma pauta. Aula 3: dados públicos. Aula 6: todo número tem dono e tem janela. Lage, A reportagem: tipos de fonte."
+ },
+ {
+  "id": "PA20",
+  "eixo": "pauta",
+  "casoId": "blackfriday",
+  "caso": "Black Friday: a compra hoje, a parcela depois",
+  "fonte": "Folha de S.Paulo, sexta-feira, 27/11/2026, p. A32",
+  "contexto": [
+   "A Folha publicou na sexta-feira, 27 de novembro, dia da Black Friday, que o brasileiro chegou à data mais endividado do que no ano passado. Para atrair o consumidor, as lojas ofereceram cupons de até R$ 1.000, desconto no Pix, cashback (parte do dinheiro de volta), lives com influenciadores e parcelamento em até 27 vezes sem juros.",
+   "Um levantamento da Serasa Experian do fim de outubro apontou que 66% dos brasileiros que pretendiam comprar na Black Friday iam usar o crédito parcelado. Diferentemente de 2025, a primeira parcela do 13º salário só cai até segunda-feira, 30, depois do fim de semana de promoções.",
+   "Na mesma página, uma reportagem conta a história de uma criadora de conteúdo de 29 anos que, desde a pandemia, perdeu o controle das compras de cosméticos e chegou a gastar R$ 11,4 mil num ano."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "A Black Friday já passou. Que matéria de Campinas ainda cabe em dezembro? Escreva a pergunta que ela responde e o “por que agora”, com data ou número (pense na primeira parcela, na fatura do cartão, no 13º).",
+   "Onde estão os dados? Diga dois documentos ou bases (reclamações de consumidor, endividamento, inadimplência), quem os produz e o recorte que você pediria para Campinas.",
+   "Liste quatro fontes e classifique cada uma como oficial, oficiosa, independente ou personagem. Como a história da criadora de conteúdo serve de modelo para o seu personagem, e que cuidado você teria ao expor a vida financeira de alguém?"
+  ],
+  "base": "Aula 2: anatomia de uma pauta. Aula 3: por que agora (gancho é fato datado) e dados públicos. Lage, A reportagem: tipos de fonte."
+ },
+ {
+  "id": "AP16",
+  "eixo": "apuracao",
+  "casoId": "bets",
+  "caso": "Bets ilegais nos anúncios das redes",
+  "fonte": "O Estado de S. Paulo, segunda-feira, 23/11/2026, p. A16 (chamada na capa)",
+  "contexto": [
+   "O Estadão publicou na segunda-feira, 23 de novembro, uma reportagem do Estadão Verifica (a equipe de checagem do jornal): mais de um mês depois de o governo proibir as bets, a equipe achou dez links patrocinados (anúncios pagos) no Instagram e no Facebook que levam a sites de apostas esportivas e de caça-níqueis online, como o “jogo do tigrinho”. A partir desses anúncios, chegou a 30 sites clandestinos.",
+   "Os anúncios usam frases como “aqui nunca paramos” e “de volta ao jogo”. Um deles promete mais de R$ 3 milhões em prêmios por mês. Alguns traziam comentários de perfis falsos (foto genérica, nenhuma postagem, números em sequência no nome de usuário). Um post patrocinado no Instagram usava uma falsa reportagem do próprio Estadão, com visual parecido com o do site, e o botão “baixar” levava à loja Google Play, onde o aplicativo da casa clandestina aparecia com mais de 670 mil downloads. O mesmo truque foi achado com uma falsificação do g1.",
+   "O jornal diz que monitorou as redes também em períodos anteriores e achou o mesmo padrão, com outras 20 casas ilegais. As regras de publicidade da Meta proíbem anúncio de produto ou serviço ilegal. Procurada, a Meta disse que não permite anúncios ilegais e que os remove assim que os identifica. O Ministério da Fazenda disse que atua contra o mercado ilegal de apostas e sugeriu procurar o Ministério da Justiça, que não respondeu."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Anúncio em rede social some do ar. Como o repórter guarda a prova do que viu, para que ninguém possa dizer depois que o anúncio não existia? Liste o que registrar de cada anúncio.",
+   "Como o jornal chegou de dez anúncios a 30 sites? Explique por que um levantamento próprio precisa dizer o método (período do monitoramento, onde buscou, critério para chamar um site de clandestino).",
+   "A Meta respondeu de forma genérica, a Fazenda indicou outro ministério e o Ministério da Justiça não respondeu. Como cada uma dessas respostas entra no texto? Escreva a frase da que não respondeu.",
+   "Classifique as fontes da matéria como oficial, oficiosa, independente ou personagem. Quem falta ouvir?"
+  ],
+  "base": "Aula 3: a fonte fala, o documento comprova; a recusa também é informação. Aula 6: todo número tem dono e tem janela. Lage, A reportagem: tipos de fonte."
+ },
+ {
+  "id": "AP17",
+  "eixo": "apuracao",
+  "casoId": "fictor",
+  "caso": "Fictor: R$ 4,3 bilhões bloqueados",
+  "fonte": "Folha de S.Paulo, sexta-feira, 27/11/2026, p. A30, e O Estado de S. Paulo, sexta-feira, 27/11/2026, p. B10",
+  "contexto": [
+   "A Folha e o Estadão publicaram na sexta-feira, 27 de novembro, que a Polícia Civil e o Ministério Público de São Paulo fizeram na quinta, 26, uma operação contra o Grupo Fictor, investigado por fraude financeira, lavagem de dinheiro e desvio de recursos de investidores. O grupo tinha tentado comprar o Banco Master.",
+   "A 3ª Vara de Falências da Justiça determinou o bloqueio de R$ 4,3 bilhões de 233 investigados (59 pessoas e 174 empresas). Em entrevista, o delegado Luciano Tuma disse que o grupo prometia rendimento de 1,5% a 3% ao mês, que seria aplicado no agronegócio, mas que, segundo a investigação, nem 10% do dinheiro foi investido em grãos: os investidores antigos seriam pagos com o dinheiro dos novos, o que caracteriza pirâmide financeira. O Estadão acrescentou que, segundo o Ministério Público, o presidente da Fictor “inflou” o capital da holding para R$ 1 bilhão.",
+   "Em nota, o Grupo Fictor disse que acompanha o caso, que está à disposição das autoridades e que reafirma o compromisso com a condução do seu processo de recuperação judicial."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "A palavra “pirâmide” vem de quem? Mostre como o texto atribui cada acusação (polícia, Ministério Público, Justiça) e por que nenhuma delas é ainda condenação.",
+   "Que documentos públicos o repórter pode consultar para ir além da entrevista do delegado? Diga o que cada um comprova.",
+   "A nota da Fictor não responde a nenhuma acusação específica. Como o texto deve apresentá-la, e o que o repórter pergunta de novo à empresa?",
+   "Quem é o personagem dessa história, e como você o acharia sem expor quem não quer aparecer? Classifique as demais fontes."
+  ],
+  "base": "Aula 3: a fonte fala, o documento comprova; a recusa também é informação. Aula 6: a escada da atribuição. Lage, A reportagem: fontes oficiais, oficiosas e independentes."
+ },
+ {
+  "id": "AP18",
+  "eixo": "apuracao",
+  "casoId": "voepass",
+  "caso": "O cemitério de aviões da Voepass",
+  "fonte": "Folha de S.Paulo, segunda-feira, 23/11/2026, Cotidiano, p. A29 (foto na capa)",
+  "contexto": [
+   "A Folha publicou na segunda-feira, 23 de novembro, com foto na capa, que aviões da Voepass estão abandonados num terreno ao lado do Aeroporto Estadual Dr. Leite Lopes, em Ribeirão Preto (SP), num cemitério de aeronaves visível da praça, na parte externa do aeroporto. São cinco aviões ATR, alguns ainda com as marcas da Voepass e da Passaredo (antigo nome da empresa).",
+   "A Voepass teve as operações suspensas pela Anac em março de 2025 e o certificado cassado em junho daquele ano, depois que um ATR 72 da companhia caiu em Vinhedo (SP), em agosto de 2024, matando 62 pessoas. Os aviões do cemitério não são o que caiu.",
+   "A reportagem descreve um deles, de prefixo PR-PDY, cujo último voo teria ocorrido em maio de 2025, segundo o histórico de uma plataforma de rastreamento de voos. Sobre um dos assentos, uma revista de bordo amassada, com uma praia paradisíaca na capa. A página traz fotos de Zanone Fraissat e uma linha do tempo da empresa (fundada em 1995, em Ribeirão Preto).",
+   "A companhia afirma que as empresas de leasing (as donas dos aviões, que os alugavam à Voepass) são responsáveis pelos restos das aeronaves. Procurados, advogados dos arrendadores não quiseram comentar."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "A companhia diz que os restos são responsabilidade das donas dos aviões; os advogados delas não quiseram comentar. Como essa recusa entra no texto? Escreva a frase.",
+   "Como o repórter descobre de quem é cada avião sem depender da empresa? Diga que registro público consultaria a partir do prefixo (PR-PDY) e quem mais responde pelo terreno.",
+   "“O último voo teria ocorrido em maio de 2025, segundo o histórico de uma plataforma”: por que o “teria” e a atribuição estão ali? Como confirmar a data?",
+   "Vinhedo fica na região de Campinas. Que pergunta local essa matéria abre, e quem você ouviria? Classifique as fontes."
+  ],
+  "base": "Aula 3: a fonte fala, o documento comprova; a recusa também é informação. Aula 6: a escada da atribuição; todo número tem dono e tem janela."
+ },
+ {
+  "id": "TX16",
+  "eixo": "texto",
+  "casoId": "reajuste",
+  "caso": "R$ 8,8 bilhões: o número no lide",
+  "fonte": "Folha de S.Paulo, segunda-feira, 23/11/2026, Economia, p. A14 (chamada na capa)",
+  "contexto": [
+   "A Folha publicou na segunda-feira, 23 de novembro, que o governo Lula reservou R$ 8,8 bilhões na proposta de Orçamento de 2027 para reajustar o salário dos servidores do Poder Executivo federal. Segundo o jornal, o valor não basta para repor a inflação de todo o funcionalismo, como Lula prometeu em campanha.",
+   "A conta do jornal: R$ 8,8 bilhões equivalem a uma correção de menos de 3% sobre a folha de 2026. A Secretaria de Política Econômica do Ministério da Fazenda projeta que o INPC (o índice de inflação das famílias que ganham até cinco salários mínimos, muito usado em negociação salarial) feche este ano em 5,1%.",
+   "Duas pessoas do governo com conhecimento do assunto reconheceram à Folha, sob reserva (sem dar o nome), que a verba pode não cobrir um reajuste igual para todos pela inflação. Representantes das categorias também veem risco de perda real. Em nota, o Ministério da Gestão disse que o Orçamento é uma “peça autorizativa” e que os gastos serão direcionados em 2027.",
+   "É um assunto federal. Mas a Prefeitura de Campinas também tem milhares de servidores, uma data-base de reajuste e um projeto de Orçamento municipal para 2027, que passa pela Câmara Municipal no fim do ano."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Escreva o lide da notícia (até 40 palavras) com o número que o leitor entende. Conte as palavras e informe o total. Qual número vai no lide: R$ 8,8 bilhões, “menos de 3%” ou 5,1%? Por quê?",
+   "A afirmação de que a verba não repõe a inflação é de quem? Reescreva a frase aplicando a escada da atribuição (conta do jornal, projeção da Fazenda, pessoas do governo sob reserva).",
+   "A nota do Ministério da Gestão diz que o Orçamento é “peça autorizativa”. Traduza para o leitor, sem jargão, em uma frase, e diga em que parágrafo ela entra."
+  ],
+  "base": "Aula 4: 3Q·CO·PQ, pirâmide invertida e teto de 40 palavras; todo número vem com a janela. Aula 6: a escada da atribuição."
+ },
+ {
+  "id": "TX17",
+  "eixo": "texto",
+  "casoId": "comparato",
+  "caso": "Morre Fábio Konder Comparato: o obituário",
+  "fonte": "O Estado de S. Paulo, quarta-feira, 25/11/2026, p. A11 (chamada na capa)",
+  "contexto": [
+   "Você é o repórter de plantão e recebeu da apuração os fatos abaixo, todos confirmados. A notícia vai sair na quarta-feira, 25 de novembro."
+  ],
+  "fatos": [
+   "O jurista e professor Fábio Konder Comparato morreu na madrugada de terça-feira, 24 de novembro, aos 90 anos.",
+   "Segundo a USP, a causa foi insuficiência cardiorrespiratória, condição de que ele se tratava havia 20 anos.",
+   "Era professor emérito da Faculdade de Direito da USP. Formou-se ali em 1959, fez doutorado na Universidade de Paris (1963), tornou-se professor titular em 1976, aposentou-se em 2006 e foi nomeado emérito em 2009.",
+   "Escreveu obras de Direito Constitucional, Direito Comercial e direitos humanos; atuou contra a ditadura militar; fundou a Escola de Governo, que forma novos governantes em vários Estados.",
+   "O presidente do STF, Edson Fachin, o chamou de “uma das mais expressivas referências do pensamento jurídico brasileiro”.",
+   "O presidente Lula foi ao velório e escreveu numa rede social que Comparato teve papel protagonista na Constituinte de 1988.",
+   "A Faculdade de Direito da USP chamou a perda de “irreparável”."
+  ],
+  "pergunta": [
+   "Escreva o lide (até 40 palavras): quem morreu, quando, com que idade, e por que ele importa para o leitor. Conte as palavras e informe o total.",
+   "Qual destes fatos fica fora do lide e vai para o segundo parágrafo: a causa da morte, a trajetória acadêmica ou as homenagens? Justifique pela pirâmide invertida.",
+   "Das homenagens, qual citação você usaria e por quê? Explique por que um obituário informativo não pode trocar fatos por adjetivos (“grande”, “brilhante”, “genial”)."
+  ],
+  "base": "Aula 4: 3Q·CO·PQ, pirâmide invertida e teto de 40 palavras. Stancki, Entranhas da imprensa: a diferença entre informar e opinar."
+ },
+ {
+  "id": "TX18",
+  "eixo": "texto",
+  "casoId": "censo",
+  "caso": "50,1%: maioria, mas abaixo da população",
+  "fonte": "Folha de S.Paulo, sexta-feira, 27/11/2026, Cotidiano, p. A43 (chamada na capa)",
+  "contexto": [
+   "Folha e Estadão publicaram na sexta-feira, 27 de novembro, os resultados do Censo da Educação Superior, feito pelo Inep, órgão do Ministério da Educação. O país bateu recorde: 10,6 milhões de estudantes de graduação. A maioria (51,5%) está em cursos a distância, mas o presencial voltou a ganhar alunos depois de nove anos de queda. O número de cursos a distância caiu pela primeira vez: de 11.297 em 2024 para 11.205 em 2025 (menos 1%).",
+   "Pela primeira vez, os estudantes que se autodeclaram pretos, pardos ou indígenas são maioria nas universidades federais: 658,9 mil de cerca de 1,3 milhão, ou 50,1%. Em 2013, eram 22,5%. Mas, segundo a Folha, a fatia de pretos e pardos nas federais ainda está abaixo da proporção na população: o último Censo do IBGE mostrou que 55,5% dos brasileiros se declaram pretos ou pardos.",
+   "Em maio do ano passado, o governo apertou as regras do ensino a distância, criou os cursos semipresenciais e proibiu o EaD em medicina, direito, odontologia, enfermagem e psicologia."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Escreva o lide sobre os estudantes pretos, pardos e indígenas nas federais (até 40 palavras), com o número e a janela (de quando a quando). Conte as palavras.",
+   "O mesmo dado permite dois títulos: “maioria pela primeira vez” e “ainda abaixo da proporção da população”. Os dois são verdadeiros? Escreva um título que diga o fato sem torcer o número para nenhum lado.",
+   "O texto compara “pretos, pardos e indígenas” (50,1%) com “pretos e pardos” na população (55,5%). Por que essa comparação exige cuidado, e como você a escreveria com precisão?"
+  ],
+  "base": "Aula 4: lide, pirâmide invertida, todo número vem com a janela. Aula 6: o título diz o fato; todo número tem dono e tem janela."
+ },
+ {
+  "id": "TX19",
+  "eixo": "texto",
+  "casoId": "trabuco",
+  "caso": "Trabuco na Fazenda: quem é “o mercado”?",
+  "fonte": "Folha de S.Paulo, sexta-feira, 27/11/2026, capa, e O Estado de S. Paulo, sexta-feira, 27/11/2026, capa",
+  "contexto": [
+   "Na quinta-feira, 26 de novembro, Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco, aceitou o convite de Lula para ser ministro da Fazenda no próximo governo. Os dois jornais deram o fato na capa de sexta-feira, 27.",
+   "Folha: a decisão foi tomada na noite de quinta, em reunião no Palácio da Alvorada. “Para o mercado, a escolha indica a possibilidade de ajuste fiscal.” Durante o dia, diante da expectativa, “a Bolsa subiu 6,2% e o dólar fechou em queda de 1,26%, a R$ 5,744”. Empresários, banqueiros, economistas e entidades elogiaram; “para analistas, Trabuco reúne credibilidade e trânsito político”. Filho de uma empregada doméstica e de um motorista de caminhão, entrou no Bradesco aos 17 anos, em 1969, e cursou filosofia na Unesp.",
+   "Estadão: “O mercado esperava um nome que desse credibilidade à economia, contivesse gastos e estabilizasse a trajetória da dívida pública. Os sinais de que Trabuco poderia aceitar o cargo foram suficientes para o Ibovespa fechar ontem em alta de 6,07%, aos 176,7 mil pontos. O dólar caiu 1,26%, para R$ 5,74.” O jornal diz que a escolha provoca críticas de petistas."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Na grade 3Q·CO·PQ, qual é o Por quê da alta da Bolsa? Ele é um fato observado ou a avaliação de alguém? Reescreva a frase do Estadão (“foram suficientes para...”) aplicando a escada da atribuição.",
+   "Os dois jornais dão números diferentes para a Bolsa no mesmo dia (6,2% e 6,07%). O que o repórter faz diante disso, e onde confere?",
+   "“O mercado” e “analistas” não têm nome. Quem são, e como o texto identifica melhor essas vozes?",
+   "Escreva o lide (até 40 palavras) só com fatos, deixando a avaliação para o parágrafo seguinte. Conte as palavras."
+  ],
+  "base": "Aula 4: o Por quê é o campo mais perigoso; todo número vem com a janela. Aula 6: a escada da atribuição; todo número tem dono e tem janela."
+ },
+ {
+  "id": "TX20",
+  "eixo": "texto",
+  "casoId": "fictor",
+  "caso": "Fictor: escrever a acusação sem condenar",
+  "fonte": "Folha de S.Paulo, sexta-feira, 27/11/2026, p. A30, e O Estado de S. Paulo, sexta-feira, 27/11/2026, p. B10",
+  "contexto": [
+   "A Folha e o Estadão publicaram na sexta-feira, 27 de novembro, que a Polícia Civil e o Ministério Público de São Paulo fizeram na quinta, 26, uma operação contra o Grupo Fictor, investigado por fraude financeira, lavagem de dinheiro e desvio de recursos de investidores. O grupo tinha tentado comprar o Banco Master.",
+   "A 3ª Vara de Falências da Justiça determinou o bloqueio de R$ 4,3 bilhões de 233 investigados (59 pessoas e 174 empresas). Em entrevista, o delegado Luciano Tuma disse que o grupo prometia rendimento de 1,5% a 3% ao mês, que seria aplicado no agronegócio, mas que, segundo a investigação, nem 10% do dinheiro foi investido em grãos: os investidores antigos seriam pagos com o dinheiro dos novos, o que caracteriza pirâmide financeira. O Estadão acrescentou que, segundo o Ministério Público, o presidente da Fictor “inflou” o capital da holding para R$ 1 bilhão.",
+   "Em nota, o Grupo Fictor disse que acompanha o caso, que está à disposição das autoridades e que reafirma o compromisso com a condução do seu processo de recuperação judicial."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Escreva o lide (até 40 palavras) da operação contra a Fictor, sem afirmar que houve pirâmide como fato. Conte as palavras.",
+   "Escolha os verbos: “é suspeito de”, “é investigado por”, “praticou”, “segundo a polícia”. Quais servem nessa fase, e por quê?",
+   "“Pirâmide financeira” é jargão para parte dos leitores. Explique em uma frase, sem jargão, como funciona o esquema de que o grupo é suspeito, atribuindo a quem disse."
+  ],
+  "base": "Aula 4: 3Q·CO·PQ, pirâmide invertida e teto de 40 palavras. Aula 6: a escada da atribuição. Stancki, Entranhas da imprensa: precisão e clareza no gênero informativo."
+ },
+ {
+  "id": "ED16",
+  "eixo": "edicao",
+  "casoId": "bets",
+  "caso": "Como mostrar o anúncio do golpe",
+  "fonte": "O Estado de S. Paulo, segunda-feira, 23/11/2026, p. A16 (chamada na capa)",
+  "contexto": [
+   "O Estadão publicou na segunda-feira, 23 de novembro, uma reportagem do Estadão Verifica (a equipe de checagem do jornal): mais de um mês depois de o governo proibir as bets, a equipe achou dez links patrocinados (anúncios pagos) no Instagram e no Facebook que levam a sites de apostas esportivas e de caça-níqueis online, como o “jogo do tigrinho”. A partir desses anúncios, chegou a 30 sites clandestinos.",
+   "Os anúncios usam frases como “aqui nunca paramos” e “de volta ao jogo”. Um deles promete mais de R$ 3 milhões em prêmios por mês. Alguns traziam comentários de perfis falsos (foto genérica, nenhuma postagem, números em sequência no nome de usuário). Um post patrocinado no Instagram usava uma falsa reportagem do próprio Estadão, com visual parecido com o do site, e o botão “baixar” levava à loja Google Play, onde o aplicativo da casa clandestina aparecia com mais de 670 mil downloads. O mesmo truque foi achado com uma falsificação do g1.",
+   "O jornal diz que monitorou as redes também em períodos anteriores e achou o mesmo padrão, com outras 20 casas ilegais. As regras de publicidade da Meta proíbem anúncio de produto ou serviço ilegal. Procurada, a Meta disse que não permite anúncios ilegais e que os remove assim que os identifica. O Ministério da Fazenda disse que atua contra o mercado ilegal de apostas e sugeriu procurar o Ministério da Justiça, que não respondeu."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "A página precisa mostrar os anúncios como prova. Que cuidados de edição você toma ao publicar a captura de tela de um anúncio de bet ilegal, para não fazer propaganda dela (pense em link, QR code, nome da casa, botão “jogar agora”)?",
+   "Um dos anúncios imita uma reportagem do próprio Estadão. Como a página mostra essa imagem sem que o leitor a confunda com uma notícia verdadeira? Escreva a legenda.",
+   "Que número da apuração vira destaque gráfico (olho ou infográfico), e como ele aparece com fonte e janela?"
+  ],
+  "base": "Aula 5: a foto como informação. Aula 6: o teste da legenda; todo número tem dono e tem janela. Aula 7: hierarquia visual."
+ },
+ {
+  "id": "ED17",
+  "eixo": "edicao",
+  "casoId": "voepass",
+  "caso": "A foto do cemitério de aviões",
+  "fonte": "Folha de S.Paulo, segunda-feira, 23/11/2026, Cotidiano, p. A29 (foto na capa)",
+  "contexto": [
+   "A Folha publicou na segunda-feira, 23 de novembro, com foto na capa, que aviões da Voepass estão abandonados num terreno ao lado do Aeroporto Estadual Dr. Leite Lopes, em Ribeirão Preto (SP), num cemitério de aeronaves visível da praça, na parte externa do aeroporto. São cinco aviões ATR, alguns ainda com as marcas da Voepass e da Passaredo (antigo nome da empresa).",
+   "A Voepass teve as operações suspensas pela Anac em março de 2025 e o certificado cassado em junho daquele ano, depois que um ATR 72 da companhia caiu em Vinhedo (SP), em agosto de 2024, matando 62 pessoas. Os aviões do cemitério não são o que caiu.",
+   "A reportagem descreve um deles, de prefixo PR-PDY, cujo último voo teria ocorrido em maio de 2025, segundo o histórico de uma plataforma de rastreamento de voos. Sobre um dos assentos, uma revista de bordo amassada, com uma praia paradisíaca na capa. A página traz fotos de Zanone Fraissat e uma linha do tempo da empresa (fundada em 1995, em Ribeirão Preto).",
+   "A companhia afirma que as empresas de leasing (as donas dos aviões, que os alugavam à Voepass) são responsáveis pelos restos das aeronaves. Procurados, advogados dos arrendadores não quiseram comentar."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "A tragédia de Vinhedo matou 62 pessoas, mas os aviões do cemitério não são o que caiu. Escreva a legenda da foto principal (a carcaça com a revista de bordo amassada) de modo que o leitor não pense que vê os restos do acidente.",
+   "A palavra “cemitério” no título é adequada numa matéria ligada a um desastre com mortos? Defenda ou proponha outra, explicando o critério.",
+   "A página traz uma linha do tempo da empresa. Que datas não podem faltar nela, e por que a linha do tempo informa melhor do que um parágrafo com as mesmas datas?"
+  ],
+  "base": "Aula 5: foto é informação, não ilustração. Aula 6: o teste da legenda; o título diz o fato. Aula 7: hierarquia visual."
+ },
+ {
+  "id": "ED18",
+  "eixo": "edicao",
+  "casoId": "aluguel",
+  "caso": "O infográfico da Paulista contra a Oscar Freire",
+  "fonte": "O Estado de S. Paulo, segunda-feira, 23/11/2026, Economia & Negócios, p. B8 (foto na capa)",
+  "contexto": [
+   "O Estadão publicou na segunda-feira, 23 de novembro, com foto na capa, que a Avenida Paulista tomou da Rua Oscar Freire, nos Jardins, a liderança no preço máximo pedido para alugar lojas em São Paulo.",
+   "Segundo a consultoria imobiliária Cushman & Wakefield, no primeiro trimestre de 2026 a mediana dos preços máximos pedidos para alugar lojas foi de R$ 565,70 por metro quadrado na Paulista, 12,4% acima dos R$ 503,40 da Oscar Freire. No segundo trimestre: R$ 516,20 na Paulista e R$ 472,60 na Oscar Freire. Em 2025, os preços pedidos caíram cerca de 20% nos principais eixos comerciais de São Paulo e do Rio; na Oscar Freire, quase 30%.",
+   "Outra empresa, a Seed Digital, que conta visitantes com sensores e inteligência artificial, mediu o fluxo nas lojas: no primeiro semestre, mais 0,7% na Paulista e menos 12,5% na Oscar Freire; em setembro, mais 9,1% na Paulista e menos 19,3% na Oscar Freire, na comparação com o ano anterior.",
+   "Especialistas ouvidos atribuem a mudança à chegada de grandes redes à Paulista, ao fechamento da avenida para carros aos domingos e à volta do trabalho presencial; e, na Oscar Freire, à mudança das grifes de luxo para os shoppings, ao comércio eletrônico, à segurança e ao trânsito."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Que gráfico mostra melhor a virada: barras por trimestre, linha no tempo ou dois números lado a lado? Desenhe em palavras e diga por quê.",
+   "Escreva o título do infográfico e a linha da fonte. Por que “preço pedido” e “mediana” precisam aparecer, ainda que em letra menor?",
+   "A matéria tem duas pesquisas de empresas diferentes (preço e fluxo de visitantes). Elas podem ir no mesmo gráfico? O que se perde se forem misturadas?",
+   "No Jornal Vertical do Bairro a bairro, a página é estreita e alta. Como fica esse gráfico?"
+  ],
+  "base": "Aula 6: todo número tem dono e tem janela (ele mede o quê, exatamente?). Aula 7: diagramação no template do Jornal Vertical, grid e hierarquia visual."
+ },
+ {
+  "id": "ED19",
+  "eixo": "edicao",
+  "casoId": "chuvas",
+  "caso": "O mapa das mortes na chuva",
+  "fonte": "O Estado de S. Paulo, quarta-feira, 25/11/2026, Metrópole, p. A16 (chamada na capa)",
+  "contexto": [
+   "O Estadão publicou na quarta-feira, 25 de novembro, que o Estado de São Paulo registrou dez mortes em ocorrências relacionadas às chuvas em um mês, entre 24 de outubro e 23 de novembro. O levantamento é da Defesa Civil estadual. No ano, são 30 mortes associadas aos temporais.",
+   "As dez mortes do mês, segundo a reportagem: duas pessoas atingidas por raio perto de uma árvore em Ourinhos (24/10); duas mulheres arrastadas pela correnteza ao atravessar um córrego no bairro Casa Branca, em Jundiaí (25/10); uma mulher de 30 anos cujo carro foi levado pela água em Pinhalzinho (26/10); duas pessoas num desabamento na capital (2/11); um pescador de 50 anos afogado após um acidente entre dois barcos no Rio Dourado, em Lins (8/11); uma pessoa numa enxurrada na capital (11/11); e uma mulher arrastada pela correnteza ao atravessar a ponte de acesso ao bairro Casanga, em Ubatuba (23/11).",
+   "O período coincide com a intensificação do El Niño. O boletim do Painel El Niño, de instituições como o Inpe e o Inmet, indica maior chance de chuva acima da média em partes do Sudeste até janeiro de 2027. Na capital, novembro já tinha 158,4 mm de chuva, 19% acima da média do mês."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Proponha um mapa das dez mortes do mês: o que cada marcação mostra (cidade, data, tipo de ocorrência) e o que o leitor precisa entender sem ler o texto.",
+   "Entre as dez mortes há raio, desabamento e o afogamento de um pescador após acidente entre barcos. O que o mapa e a legenda precisam dizer sobre quem decidiu o que é “morte relacionada às chuvas”?",
+   "Escreva o título do mapa e a linha da fonte, com a janela (de quando a quando).",
+   "Como tratar na página as vítimas, que são pessoas e não pontos num mapa? Diga o que você publicaria e o que evitaria."
+  ],
+  "base": "Aula 6: todo número tem dono e tem janela; o título diz o fato. Aula 7: diagramação e hierarquia visual. Aula 5: a foto como informação."
+ },
+ {
+  "id": "AP19",
+  "eixo": "apuracao",
+  "casoId": "aluguel",
+  "caso": "Preço pedido não é preço pago",
+  "fonte": "O Estado de S. Paulo, segunda-feira, 23/11/2026, Economia & Negócios, p. B8 (foto na capa)",
+  "contexto": [
+   "O Estadão publicou na segunda-feira, 23 de novembro, com foto na capa, que a Avenida Paulista tomou da Rua Oscar Freire, nos Jardins, a liderança no preço máximo pedido para alugar lojas em São Paulo.",
+   "Segundo a consultoria imobiliária Cushman & Wakefield, no primeiro trimestre de 2026 a mediana dos preços máximos pedidos para alugar lojas foi de R$ 565,70 por metro quadrado na Paulista, 12,4% acima dos R$ 503,40 da Oscar Freire. No segundo trimestre: R$ 516,20 na Paulista e R$ 472,60 na Oscar Freire. Em 2025, os preços pedidos caíram cerca de 20% nos principais eixos comerciais de São Paulo e do Rio; na Oscar Freire, quase 30%.",
+   "Outra empresa, a Seed Digital, que conta visitantes com sensores e inteligência artificial, mediu o fluxo nas lojas: no primeiro semestre, mais 0,7% na Paulista e menos 12,5% na Oscar Freire; em setembro, mais 9,1% na Paulista e menos 19,3% na Oscar Freire, na comparação com o ano anterior.",
+   "Especialistas ouvidos atribuem a mudança à chegada de grandes redes à Paulista, ao fechamento da avenida para carros aos domingos e à volta do trabalho presencial; e, na Oscar Freire, à mudança das grifes de luxo para os shoppings, ao comércio eletrônico, à segurança e ao trânsito."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Aplique as perguntas do número a “R$ 565,70 por metro quadrado”: quem produziu, mede o quê exatamente, de que período, como foi calculado e com o que se compara.",
+   "As duas pesquisas são de empresas privadas (uma consultoria imobiliária e uma empresa que vende contagem de visitantes). O que muda para o leitor saber disso, e como o texto informa?",
+   "As causas da virada (grandes redes, fechamento da avenida, comércio eletrônico) são de quem? Que fontes independentes e que personagens confirmariam ou contestariam essa explicação?"
+  ],
+  "base": "Aula 6: todo número tem dono e tem janela (as cinco perguntas, inclusive quem ganha se ele circular). Aula 3: a fonte fala, o documento comprova. Lage, A reportagem: tipos de fonte."
+ },
+ {
+  "id": "AP20",
+  "eixo": "apuracao",
+  "casoId": "censo",
+  "caso": "Autodeclaração: o que o Censo conta",
+  "fonte": "Folha de S.Paulo, sexta-feira, 27/11/2026, Cotidiano, p. A43 (chamada na capa)",
+  "contexto": [
+   "Folha e Estadão publicaram na sexta-feira, 27 de novembro, os resultados do Censo da Educação Superior, feito pelo Inep, órgão do Ministério da Educação. O país bateu recorde: 10,6 milhões de estudantes de graduação. A maioria (51,5%) está em cursos a distância, mas o presencial voltou a ganhar alunos depois de nove anos de queda. O número de cursos a distância caiu pela primeira vez: de 11.297 em 2024 para 11.205 em 2025 (menos 1%).",
+   "Pela primeira vez, os estudantes que se autodeclaram pretos, pardos ou indígenas são maioria nas universidades federais: 658,9 mil de cerca de 1,3 milhão, ou 50,1%. Em 2013, eram 22,5%. Mas, segundo a Folha, a fatia de pretos e pardos nas federais ainda está abaixo da proporção na população: o último Censo do IBGE mostrou que 55,5% dos brasileiros se declaram pretos ou pardos.",
+   "Em maio do ano passado, o governo apertou as regras do ensino a distância, criou os cursos semipresenciais e proibiu o EaD em medicina, direito, odontologia, enfermagem e psicologia."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Cor ou raça, no Censo da Educação Superior, é informada como? Por que o texto precisa dizer “se autodeclaram”, e que limite isso traz para a comparação entre 2013 e 2025?",
+   "O número de 2025 foi comparado com o Censo do IBGE. São pesquisas diferentes, de anos diferentes e com grupos diferentes (com e sem indígenas). Como o repórter confere se a comparação se sustenta, e com quem?",
+   "Onde estão os microdados do Censo da Educação Superior, quem os produz, e que pergunta sobre Campinas eles permitem responder?",
+   "Classifique as fontes (Inep, Semesp, especialistas, estudantes) como oficial, oficiosa, independente ou personagem, e diga quem tem interesse no resultado."
+  ],
+  "base": "Aula 6: todo número tem dono e tem janela. Aula 3: dados públicos; regra da casa, número sem origem declarada não entra no texto. Lage, A reportagem: tipos de fonte."
+ },
+ {
+  "id": "ED20",
+  "eixo": "edicao",
+  "casoId": "reajuste",
+  "caso": "O infográfico do reajuste",
+  "fonte": "Folha de S.Paulo, segunda-feira, 23/11/2026, Economia, p. A14 (chamada na capa)",
+  "contexto": [
+   "A Folha publicou na segunda-feira, 23 de novembro, que o governo Lula reservou R$ 8,8 bilhões na proposta de Orçamento de 2027 para reajustar o salário dos servidores do Poder Executivo federal. Segundo o jornal, o valor não basta para repor a inflação de todo o funcionalismo, como Lula prometeu em campanha.",
+   "A conta do jornal: R$ 8,8 bilhões equivalem a uma correção de menos de 3% sobre a folha de 2026. A Secretaria de Política Econômica do Ministério da Fazenda projeta que o INPC (o índice de inflação das famílias que ganham até cinco salários mínimos, muito usado em negociação salarial) feche este ano em 5,1%.",
+   "Duas pessoas do governo com conhecimento do assunto reconheceram à Folha, sob reserva (sem dar o nome), que a verba pode não cobrir um reajuste igual para todos pela inflação. Representantes das categorias também veem risco de perda real. Em nota, o Ministério da Gestão disse que o Orçamento é uma “peça autorizativa” e que os gastos serão direcionados em 2027.",
+   "É um assunto federal. Mas a Prefeitura de Campinas também tem milhares de servidores, uma data-base de reajuste e um projeto de Orçamento municipal para 2027, que passa pela Câmara Municipal no fim do ano."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Que comparação vira infográfico para o leitor entender, de relance, que o dinheiro não repõe a inflação? Diga quais números entram, em que forma (barras, dois números lado a lado) e com que janela.",
+   "Escreva o título do infográfico e a linha da fonte. Atenção: um número é projeção da Fazenda, outro é conta do jornal.",
+   "Uma foto de servidores serviria? Se sim, faça a pauta fotográfica (quem, onde, fazendo o quê); se não, diga por que o gráfico basta.",
+   "No Jornal Vertical do Bairro a bairro, adaptando para os servidores de Campinas, como fica o infográfico na página estreita?"
+  ],
+  "base": "Aula 6: todo número tem dono e tem janela; o título diz o fato. Aula 7: diagramação no template do Jornal Vertical. Aula 5: pauta fotográfica."
  }
 ];
