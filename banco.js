@@ -1,4 +1,4 @@
-/* O lide · banco de perguntas (44, 11 por eixo). Gerado a partir das fontes em olide/fonte. */
+/* O lide · banco de perguntas (60, 15 por eixo). Gerado a partir das fontes em olide/fonte. */
 var EIXOS = {
  "pauta": "Pauta e ângulo",
  "apuracao": "Apuração e contraditório",
@@ -888,5 +888,321 @@ var BANCO = [
    "Que informação de Campinas tornaria o post mais útil para o seu leitor, e onde você a buscaria?"
   ],
   "base": "Aula 12: a adaptação digital (o post é a mesma matéria em outra hierarquia). Aula 6: todo número tem dono e tem janela."
+ },
+ {
+  "id": "PA12",
+  "eixo": "pauta",
+  "casoId": "expectativa",
+  "caso": "Expectativa de vida: do Brasil para Campinas",
+  "fonte": "Folha de S.Paulo, sábado, 28/11/2026, p. A45, e O Estado de S. Paulo, sábado, 28/11/2026, Metrópole, p. A17 (chamadas nas duas capas)",
+  "contexto": [
+   "O IBGE divulgou na sexta-feira, 27 de novembro, as Tábuas Completas de Mortalidade. Segundo o levantamento, a expectativa de vida ao nascer no Brasil chegou a 76,9 anos em 2025. No ano anterior era de 76,6 anos: o ganho foi de 3,1 meses. As tábuas servem, entre outras coisas, para calcular valores de aposentadoria do INSS.",
+   "Entre as mulheres, a expectativa passou de 79,9 para 80,1 anos: é a primeira vez que passa de 80. Entre os homens, foi de 73,3 para 73,5 anos. Em 1940, primeiro ano da série, a média brasileira era de 45,5 anos. Em 2020 e 2021, por causa da pandemia de Covid-19, o indicador caiu (74,8 e 72,8 anos) e só depois voltou a subir.",
+   "Outros números do mesmo estudo: um homem de 20 a 24 anos tem 4,1 vezes mais chance de morrer antes dos 25 do que uma mulher da mesma idade, e o IBGE liga essa diferença a causas externas, como homicídios e acidentes de trânsito. A mortalidade infantil ficou em 12 mortes por mil nascidos vivos (era 146,6 em 1940). Quem chegou aos 50 anos em 2025 pode esperar viver, em média, mais 31,1 anos. O Brasil ainda fica abaixo de países como Suíça (84,3) e Japão (84,1)."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Transforme o estudo do IBGE numa pauta sobre Campinas para o Bairro a bairro. Qual é a pergunta que a sua matéria responde? Escreva o “por que agora” em uma linha, com data ou número.",
+   "O IBGE calcula as tábuas para o país e para os estados, não para cada cidade. Onde você buscaria dados de Campinas (expectativa de vida, mortes de homens jovens por causas externas, mortalidade infantil), quem os produz e que recorte pediria?",
+   "Liste quatro fontes e classifique cada uma como oficial, oficiosa, independente ou personagem.",
+   "Que número da sua apuração viraria infográfico, e por que ele, e não outro?"
+  ],
+  "base": "Aula 2: anatomia de uma pauta. Aula 3: por que agora e dados públicos. Aula 6: todo número tem dono e tem janela."
+ },
+ {
+  "id": "PA13",
+  "eixo": "pauta",
+  "casoId": "natal-postes",
+  "caso": "A decoração de Natal que virou piada",
+  "fonte": "Folha de S.Paulo, sábado, 28/11/2026, p. A46, e O Estado de S. Paulo, sábado, 28/11/2026, Metrópole, p. A18 (chamadas nas duas capas)",
+  "contexto": [
+   "Em novembro, os enfeites de Natal instalados nos postes de São Paulo (painéis com Papai Noel, anjos, guirlandas e árvores) viraram piada nas redes sociais. Internautas compararam as peças a trabalhos escolares impressos em casa; os painéis também foram instalados com o verso vazio, de modo que as figuras só podiam ser vistas de um lado.",
+   "Na sexta-feira, 27, o prefeito Ricardo Nunes (MDB) mandou trocar as peças pelas do ano passado. “As pessoas não gostaram. Eu também não gostei. A gente faz as coisas tentando acertar”, disse. Segundo a Prefeitura, os enfeites dos postes foram escolhidos num catálogo da Ilumina SP, a concessionária da iluminação pública, e a troca não terá custo extra porque a decoração de datas comemorativas está prevista no contrato de concessão. Nunes cancelou a presença no acendimento das luzes de Natal, na Sé. O secretário de Cultura, Totó Parente, disse que a crítica foi feita “em cima de uma decoração que não existia”.",
+   "A decoração natalina da cidade tem ainda dois contratos com institutos privados, separados dos enfeites dos postes. O Instituto Girassol recebeu R$ 6,1 milhões (o chamamento previa R$ 7 milhões) para pórticos de luz na ciclovia da avenida Paulista e uma passarela com atrações; segundo os jornais, o CNPJ do instituto está registrado num apartamento residencial no Jabaquara e a entidade não tem experiência comprovada em projetos desse porte. Procurado pelo Estadão, o instituto não se pronunciou; a Secretaria de Cultura disse à Folha que o instituto atua num endereço na Paulista. Outro contrato, de R$ 13,6 milhões, paga a árvore de 23 metros na sede da Prefeitura, uma pista de patinação no gelo e outras atrações no centro."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Transforme o caso de São Paulo numa pauta sobre a decoração de Natal de Campinas. Qual é a pergunta que a sua matéria responde? Escreva o “por que agora” em uma linha, com data ou número.",
+   "Que documentos você consultaria primeiro para saber quanto custa, quem contratou e como foi escolhida a decoração de Campinas, e onde eles estão?",
+   "Liste quatro fontes e classifique cada uma como oficial, oficiosa, independente ou personagem. Por que uma matéria feita só com as reações das redes sociais não basta?"
+  ],
+  "base": "Aula 2: anatomia de uma pauta. Aula 3: dados públicos (Diário Oficial, Portal da Transparência); a fonte fala, o documento comprova. Lage, A reportagem: fontes oficiais, oficiosas e independentes."
+ },
+ {
+  "id": "PA14",
+  "eixo": "pauta",
+  "casoId": "tarifa-horaria",
+  "caso": "A conta de luz que muda com o relógio",
+  "fonte": "Folha de S.Paulo, quarta-feira, 25/11/2026, p. A23 (chamada na capa)",
+  "contexto": [
+   "A Folha publicou na quarta-feira, 25 de novembro, que a Aneel (Agência Nacional de Energia Elétrica) propôs mudar a forma de cobrar a energia de parte dos consumidores. Hoje, casas e comércios ligados em baixa tensão pagam o mesmo preço por kWh (quilowatt-hora, a unidade que aparece na conta de luz) a qualquer hora do dia.",
+   "A proposta, chamada Tarifa Hora Certa, divide os dias úteis em três faixas: ponta (três horas seguidas no começo da noite, a mais cara, quando o consumo dispara e as usinas térmicas são ligadas), intermediária (uma hora antes e uma hora depois da ponta) e fora de ponta (o resto do dia e a madrugada, a mais barata). Seriam enquadrados automaticamente os consumidores que gastam 500 kWh por mês ou mais: cerca de 5,7 milhões de unidades, segundo a Aneel. Uma casa média gasta 170 kWh por mês. A transição iria de 2028, começando por quem gasta mais de 1.800 kWh, a 2031; quem fosse enquadrado poderia sair, mas não voltaria à tarifa comum, e sim a uma modalidade um pouco mais cara.",
+   "Já existe desde 2018 uma tarifa parecida, a tarifa branca, opcional: menos de 0,1% das unidades aderiu (69 mil). Segundo a Aneel, quem adere à tarifa por horário reduz a conta, em média, em 5%, e o desconto fora de ponta pode chegar a 23%.",
+   "A proposta também mira a geração solar feita em casas e comércios, chamada tecnicamente de MMGD (micro e minigeração distribuída): o consumidor produz energia com painéis no telhado, manda a sobra para a rede durante o dia e usa a rede à noite, abatendo o que produziu. A MMGD saltou de menos de 1 GW (gigawatt) em 2018 para quase 55 GW, perto de 20% da capacidade do país. Pela proposta, todo novo cliente com painel solar entraria obrigatoriamente na tarifa por horário, e a sobra do dia passaria a abater menos à noite (no exemplo do jornal, 1 kWh do dia abateria cerca de 0,6 kWh no pico). Barbara Rubim, presidente do conselho da Absolar (associação das empresas de energia solar), disse que a proposta vai “penalizar economicamente esse consumidor”."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Transforme a proposta da Aneel numa pauta sobre Campinas para o Bairro a bairro. Quem, na cidade, mais seria afetado? Escreva a pergunta que a sua matéria responde e o “por que agora”, em uma linha, com data ou número.",
+   "Onde você buscaria quantos consumidores de Campinas gastam mais de 500 kWh por mês e quantos têm painel solar? Diga a base de dados ou o documento, quem o produz e que recorte você pediria.",
+   "Liste quatro fontes e classifique cada uma como oficial, oficiosa, independente ou personagem. Pense num personagem que mostre o problema na prática."
+  ],
+  "base": "Aula 2: anatomia de uma pauta. Aula 3: por que agora e dados públicos. Lage, A reportagem: nos casos controversos, ouvir os porta-vozes dos diferentes interesses."
+ },
+ {
+  "id": "PA15",
+  "eixo": "pauta",
+  "casoId": "ninho",
+  "caso": "Ninho do Urubu: e os alojamentos daqui?",
+  "fonte": "Folha de S.Paulo, quarta-feira, 25/11/2026, p. A46 (chamada na capa)",
+  "contexto": [
+   "Na terça-feira, 24 de novembro, o Tribunal de Justiça do Rio de Janeiro condenou dois réus a oito anos de prisão em regime semiaberto pelo incêndio no Ninho do Urubu, o centro de treinamento do Flamengo, em fevereiro de 2019. Dez atletas das categorias de base, de 14 a 16 anos, morreram. O fogo começou num aparelho de ar-condicionado de um contêiner usado como dormitório improvisado.",
+   "Na primeira instância, em outubro de 2025, os sete acusados tinham sido absolvidos. A Promotoria recorreu, e a 3ª Câmara Criminal condenou Danilo da Silva Duarte e Wesley Gimenes, técnicos da NHJ, a empresa que instalou os módulos. Para a desembargadora Suimei Meira Cavalieri, os dois falharam nas atribuições técnicas ao permitir a instalação de uma estrutura inadequada.",
+   "Segundo a investigação, o alojamento tinha uma só porta de saída, janelas com grades fixas, nenhuma rota de fuga nem luz de emergência, e os painéis dos contêineres eram de material inflamável. O processo apontou que o centro de treinamento funcionava sem alvará, por falta do certificado do Corpo de Bombeiros; segundo a Promotoria, o local já tinha sido interditado e autuado, e em 2015, o Ministério Público tinha pedido a interdição dos alojamentos da base.",
+   "O advogado dos dois condenados, Yuri Sahione, disse ter recebido a decisão “com surpresa”, que vai recorrer e que os painéis não eram inflamáveis, segundo laudos técnicos. Darlei Pisetta, pai de uma das vítimas e representante da associação das famílias, disse que a condenação traz alento, mas que espera que alguém do Flamengo seja responsabilizado. O clube fez acordos de indenização com nove das dez famílias. A Folha deu o caso na capa e na p. A46."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Sete anos depois, a condenação reabre um assunto que existe em qualquer cidade com clube formador. Proponha uma pauta sobre Campinas para o Bairro a bairro. Qual é a pergunta que a sua matéria responde? Escreva o “por que agora” em uma linha, com data.",
+   "Que documento comprova se um alojamento de atletas está regular, quem o emite e onde você o pediria? E se o órgão não responder?",
+   "Liste quatro fontes e classifique cada uma como oficial, oficiosa, independente ou personagem. Que cuidados a apuração precisa ter ao entrevistar atletas menores de idade?"
+  ],
+  "base": "Aula 2: anatomia de uma pauta. Aula 3: a fonte fala, o documento comprova; a recusa também é informação. Lage, A reportagem: tipos de fonte."
+ },
+ {
+  "id": "AP12",
+  "eixo": "apuracao",
+  "casoId": "casa-civil",
+  "caso": "“Afirmam aliados”: dá para publicar o que ainda não foi anunciado?",
+  "fonte": "Folha de S.Paulo, sábado, 28/11/2026, p. A6, e O Estado de S. Paulo, sábado, 28/11/2026, capa",
+  "contexto": [
+   "No sábado, 28 de novembro, os jornais trataram da montagem do novo ministério de Lula (PT), reeleito em outubro. O único nome anunciado oficialmente até então era o de Luiz Carlos Trabuco, para a Fazenda, confirmado na quinta-feira, 26.",
+   "A Folha publicou na p. A6: “Lula escolhe Camilo Santana, cotado para 2030, para chefiar Casa Civil, afirmam aliados”. O texto diz que a escolha foi contada “por aliados à Folha”, que o anúncio oficial “ainda não havia sido feito até a conclusão desta edição” e que, “segundo relatos”, Camilo já despachava diariamente com o presidente. Na capa, a chamada foi “Camilo para Casa Civil, dizem aliados”. Sobre Geraldo Alckmin, a Folha escreveu que a ida dele para o Ministério da Segurança Pública “é dada como certa no Planalto”.",
+   "O Estadão, no mesmo dia, deu na capa: “Lula 4 terá Trabuco, Alckmin e Camilo como núcleo duro”. No texto da capa, diz que Lula escolheu Camilo e que “deve anunciar nos próximos dias” Alckmin na Segurança Pública, informação atribuída à repórter Vera Rosa."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "“Aliados” que contam uma decisão antes do anúncio oficial: que tipo de fonte é essa (oficial, oficiosa, independente ou personagem)? Por que o jornal não diz o nome deles?",
+   "Compare o título da Folha (“afirmam aliados”) com a manchete do Estadão (“Lula 4 terá...”, incluindo Alckmin, que ainda não tinha sido anunciado). Qual dos dois protege mais o leitor e o jornal se a informação não se confirmar? Por quê?",
+   "Que cuidados de apuração o repórter precisa ter antes de publicar uma informação de bastidor? Diga pelo menos três, e o que fazer no dia em que o anúncio oficial sair."
+  ],
+  "base": "Lage, A reportagem: fontes oficiais, oficiosas e independentes. Aula 6: a escada da atribuição. Aula 6: o título diz o fato."
+ },
+ {
+  "id": "AP13",
+  "eixo": "apuracao",
+  "casoId": "emendas-flavio",
+  "caso": "Emendas suspensas: o documento e o verbo",
+  "fonte": "Folha de S.Paulo, sábado, 28/11/2026, p. A13 (chamada na capa)",
+  "contexto": [
+   "Na sexta-feira, 27 de novembro, o ministro Flávio Dino, do STF (Supremo Tribunal Federal), mandou suspender as emendas individuais do senador Flávio Bolsonaro (PL-RJ) ao projeto do Orçamento de 2027. Emenda parlamentar é a parte do Orçamento que cada deputado e senador indica para obras e serviços, em geral nas suas bases eleitorais.",
+   "Dino atendeu a um pedido do deputado Alencar Santana (PT-SP). Segundo o pedido, Flávio cadastrou 14 emendas, no valor de R$ 79,3 milhões, quando já estava nos Estados Unidos: o prazo para apresentar emendas foi de 6 a 23 de novembro, e o senador deixou o Brasil dois dias depois do segundo turno da eleição presidencial, que perdeu para Lula. Dino deu cinco dias para o Senado informar se a viagem foi autorizada pela Mesa Diretora e se consta como missão oficial, e citou decisão de dezembro de 2025 que bloqueou emendas dos então deputados Eduardo Bolsonaro e Alexandre Ramagem, também nos Estados Unidos.",
+   "Na reportagem da Folha (p. A13), o próprio jornal descreve a saída de Flávio do país como “fuga”. Segundo o mesmo texto, um dia antes de viajar o senador tinha sido intimado a entregar os passaportes, por ordem do ministro Alexandre de Moraes, e não entregou; ele é investigado no STF, e o senador e seus aliados falam em perseguição política."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Quais documentos o repórter precisa ter em mãos (ou consultar) para escrever essa matéria com segurança? Diga onde cada um está.",
+   "O próprio jornal chama a saída do senador de “fuga”. Que dados do texto sustentam essa palavra? Quando um repórter deve usar um verbo neutro (deixou o país, viajou) e quando pode usar um verbo como “fugir”?",
+   "Quem precisa ser ouvido para a matéria ter contraditório? Classifique as fontes como oficial, oficiosa, independente ou personagem. E, para o Bairro a bairro: onde você veria as emendas que deputados e senadores mandaram para Campinas?"
+  ],
+  "base": "Aula 3: a fonte fala, o documento comprova; dados públicos (Portal da Transparência). Stancki, Entranhas da imprensa: a diferença entre informar e opinar. Lage, A reportagem: nos casos controversos, ouvir os diferentes interesses."
+ },
+ {
+  "id": "AP14",
+  "eixo": "apuracao",
+  "casoId": "natal-postes",
+  "caso": "Decoração de Natal: “não terá custo extra”",
+  "fonte": "Folha de S.Paulo, sábado, 28/11/2026, p. A46, e O Estado de S. Paulo, sábado, 28/11/2026, Metrópole, p. A18",
+  "contexto": [
+   "Em novembro, os enfeites de Natal instalados nos postes de São Paulo (painéis com Papai Noel, anjos, guirlandas e árvores) viraram piada nas redes sociais. Internautas compararam as peças a trabalhos escolares impressos em casa; os painéis também foram instalados com o verso vazio, de modo que as figuras só podiam ser vistas de um lado.",
+   "Na sexta-feira, 27, o prefeito Ricardo Nunes (MDB) mandou trocar as peças pelas do ano passado. “As pessoas não gostaram. Eu também não gostei. A gente faz as coisas tentando acertar”, disse. Segundo a Prefeitura, os enfeites dos postes foram escolhidos num catálogo da Ilumina SP, a concessionária da iluminação pública, e a troca não terá custo extra porque a decoração de datas comemorativas está prevista no contrato de concessão. Nunes cancelou a presença no acendimento das luzes de Natal, na Sé. O secretário de Cultura, Totó Parente, disse que a crítica foi feita “em cima de uma decoração que não existia”.",
+   "A decoração natalina da cidade tem ainda dois contratos com institutos privados, separados dos enfeites dos postes. O Instituto Girassol recebeu R$ 6,1 milhões (o chamamento previa R$ 7 milhões) para pórticos de luz na ciclovia da avenida Paulista e uma passarela com atrações; segundo os jornais, o CNPJ do instituto está registrado num apartamento residencial no Jabaquara e a entidade não tem experiência comprovada em projetos desse porte. Procurado pelo Estadão, o instituto não se pronunciou; a Secretaria de Cultura disse à Folha que o instituto atua num endereço na Paulista. Outro contrato, de R$ 13,6 milhões, paga a árvore de 23 metros na sede da Prefeitura, uma pista de patinação no gelo e outras atrações no centro.",
+   "O vereador Toninho Vespoli (PSOL) levou uma representação ao Ministério Público, que a analisa na Promotoria do Patrimônio Público. A Prefeitura chamou as acusações de “infundadas” e disse que elas demonstram “má-fé”. Os dois jornais deram o caso na capa de sábado, 28; a Folha publicou foto dos enfeites nos postes da Paulista (Roberto Sungi/AtoPress/Folhapress) e, na página interna, foto de funcionários instalando a decoração na esquina das avenidas São João e Ipiranga (Rafaela Araújo/Folhapress, 25/11)."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "A Prefeitura diz que a troca dos enfeites “não terá custo extra” porque está prevista no contrato de concessão. Como o repórter verifica essa afirmação? Diga o documento e o que procuraria nele.",
+   "Os jornais tratam de três coisas diferentes: os enfeites dos postes (contrato da Ilumina SP), o contrato de R$ 6,1 milhões do Instituto Girassol e o de R$ 13,6 milhões de outro instituto. Que erro um texto apressado pode cometer ao juntar “enfeites feios” e “custo elevado” na mesma frase? Escreva uma frase errada e uma certa.",
+   "O Instituto Girassol não respondeu ao Estadão. Como essa recusa deve aparecer no texto, e que outros caminhos o repórter tem para checar se o instituto tem experiência e sede?"
+  ],
+  "base": "Aula 3: a fonte fala, o documento comprova; a recusa também é informação. Aula 6: todo número tem dono e tem janela (ele mede o quê, exatamente?)."
+ },
+ {
+  "id": "AP15",
+  "eixo": "apuracao",
+  "casoId": "ninho",
+  "caso": "Ninho do Urubu: a condenação e os dois lados",
+  "fonte": "Folha de S.Paulo, quarta-feira, 25/11/2026, p. A46",
+  "contexto": [
+   "Na terça-feira, 24 de novembro, o Tribunal de Justiça do Rio de Janeiro condenou dois réus a oito anos de prisão em regime semiaberto pelo incêndio no Ninho do Urubu, o centro de treinamento do Flamengo, em fevereiro de 2019. Dez atletas das categorias de base, de 14 a 16 anos, morreram. O fogo começou num aparelho de ar-condicionado de um contêiner usado como dormitório improvisado.",
+   "Na primeira instância, em outubro de 2025, os sete acusados tinham sido absolvidos. A Promotoria recorreu, e a 3ª Câmara Criminal condenou Danilo da Silva Duarte e Wesley Gimenes, técnicos da NHJ, a empresa que instalou os módulos. Para a desembargadora Suimei Meira Cavalieri, os dois falharam nas atribuições técnicas ao permitir a instalação de uma estrutura inadequada.",
+   "Segundo a investigação, o alojamento tinha uma só porta de saída, janelas com grades fixas, nenhuma rota de fuga nem luz de emergência, e os painéis dos contêineres eram de material inflamável. O processo apontou que o centro de treinamento funcionava sem alvará, por falta do certificado do Corpo de Bombeiros; segundo a Promotoria, o local já tinha sido interditado e autuado, e em 2015, o Ministério Público tinha pedido a interdição dos alojamentos da base.",
+   "O advogado dos dois condenados, Yuri Sahione, disse ter recebido a decisão “com surpresa”, que vai recorrer e que os painéis não eram inflamáveis, segundo laudos técnicos. Darlei Pisetta, pai de uma das vítimas e representante da associação das famílias, disse que a condenação traz alento, mas que espera que alguém do Flamengo seja responsabilizado. O clube fez acordos de indenização com nove das dez famílias. A Folha deu o caso na capa e na p. A46."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "A decisão é de segunda instância e a defesa vai recorrer. O que o texto precisa deixar claro para o leitor não achar que o caso acabou? Dê uma frase errada e uma certa.",
+   "Quem precisa ser ouvido numa matéria sobre essa condenação? Classifique cada fonte como oficial, oficiosa, independente ou personagem, e diga por que a defesa entra mesmo quando o tribunal já decidiu.",
+   "O advogado afirma que laudos internacionais mostram que os painéis não eram inflamáveis; a investigação diz o contrário. Como o repórter apresenta as duas versões sem tomar partido e sem deixar a afirmação da defesa sem contexto?"
+  ],
+  "base": "Lage, A reportagem: nos casos controversos, ouvir os porta-vozes dos diferentes interesses. Aula 3: a fonte fala, o documento comprova. Aula 6: a escada da atribuição."
+ },
+ {
+  "id": "TX12",
+  "eixo": "texto",
+  "casoId": "expectativa",
+  "caso": "Expectativa de vida: dois lides para o mesmo estudo",
+  "fonte": "Folha de S.Paulo, sábado, 28/11/2026, capa e p. A45, e O Estado de S. Paulo, sábado, 28/11/2026, capa e p. A17",
+  "contexto": [
+   "O IBGE divulgou na sexta-feira, 27 de novembro, as Tábuas Completas de Mortalidade. Segundo o levantamento, a expectativa de vida ao nascer no Brasil chegou a 76,9 anos em 2025. No ano anterior era de 76,6 anos: o ganho foi de 3,1 meses. As tábuas servem, entre outras coisas, para calcular valores de aposentadoria do INSS.",
+   "Entre as mulheres, a expectativa passou de 79,9 para 80,1 anos: é a primeira vez que passa de 80. Entre os homens, foi de 73,3 para 73,5 anos. Em 1940, primeiro ano da série, a média brasileira era de 45,5 anos. Em 2020 e 2021, por causa da pandemia de Covid-19, o indicador caiu (74,8 e 72,8 anos) e só depois voltou a subir.",
+   "Outros números do mesmo estudo: um homem de 20 a 24 anos tem 4,1 vezes mais chance de morrer antes dos 25 do que uma mulher da mesma idade, e o IBGE liga essa diferença a causas externas, como homicídios e acidentes de trânsito. A mortalidade infantil ficou em 12 mortes por mil nascidos vivos (era 146,6 em 1940). Quem chegou aos 50 anos em 2025 pode esperar viver, em média, mais 31,1 anos. O Brasil ainda fica abaixo de países como Suíça (84,3) e Japão (84,1).",
+   "Os dois grandes jornais paulistas deram o mesmo estudo de formas diferentes. A Folha (capa e p. A45) destacou o total: “Expectativa de vida chega a 76,9 anos no Brasil”, com gráfico de 2020 a 2025. O Estadão (capa e p. A17) destacou as mulheres: “Expectativa de vida da mulher brasileira passa dos 80 anos”, com infográfico da série de 1940 a 2025, separando homens, mulheres e a média."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Preencha a grade 3Q·CO·PQ desta notícia. Qual campo é o mais perigoso aqui, e por quê?",
+   "A Folha escolheu o total (76,9 anos); o Estadão, as mulheres (passa de 80 pela primeira vez). Qual dos dois fatos é mais noticioso? Defenda a escolha em duas ou três linhas.",
+   "Escreva o seu lide, com até 40 palavras, com a janela do número (ano a que se refere o dado e data da divulgação) e a fonte."
+  ],
+  "base": "Aula 4: 3Q·CO·PQ, pirâmide invertida e teto de 40 palavras; todo número vem com a janela. Aula 6: o título diz o fato."
+ },
+ {
+  "id": "TX13",
+  "eixo": "texto",
+  "casoId": "tarifa-horaria",
+  "caso": "Tarifa Hora Certa: traduzir o jargão do setor elétrico",
+  "fonte": "Folha de S.Paulo, quarta-feira, 25/11/2026, p. A23",
+  "contexto": [
+   "A Folha publicou na quarta-feira, 25 de novembro, que a Aneel (Agência Nacional de Energia Elétrica) propôs mudar a forma de cobrar a energia de parte dos consumidores. Hoje, casas e comércios ligados em baixa tensão pagam o mesmo preço por kWh (quilowatt-hora, a unidade que aparece na conta de luz) a qualquer hora do dia.",
+   "A proposta, chamada Tarifa Hora Certa, divide os dias úteis em três faixas: ponta (três horas seguidas no começo da noite, a mais cara, quando o consumo dispara e as usinas térmicas são ligadas), intermediária (uma hora antes e uma hora depois da ponta) e fora de ponta (o resto do dia e a madrugada, a mais barata). Seriam enquadrados automaticamente os consumidores que gastam 500 kWh por mês ou mais: cerca de 5,7 milhões de unidades, segundo a Aneel. Uma casa média gasta 170 kWh por mês. A transição iria de 2028, começando por quem gasta mais de 1.800 kWh, a 2031; quem fosse enquadrado poderia sair, mas não voltaria à tarifa comum, e sim a uma modalidade um pouco mais cara.",
+   "Já existe desde 2018 uma tarifa parecida, a tarifa branca, opcional: menos de 0,1% das unidades aderiu (69 mil). Segundo a Aneel, quem adere à tarifa por horário reduz a conta, em média, em 5%, e o desconto fora de ponta pode chegar a 23%.",
+   "A proposta também mira a geração solar feita em casas e comércios, chamada tecnicamente de MMGD (micro e minigeração distribuída): o consumidor produz energia com painéis no telhado, manda a sobra para a rede durante o dia e usa a rede à noite, abatendo o que produziu. A MMGD saltou de menos de 1 GW (gigawatt) em 2018 para quase 55 GW, perto de 20% da capacidade do país. Pela proposta, todo novo cliente com painel solar entraria obrigatoriamente na tarifa por horário, e a sobra do dia passaria a abater menos à noite (no exemplo do jornal, 1 kWh do dia abateria cerca de 0,6 kWh no pico). Barbara Rubim, presidente do conselho da Absolar (associação das empresas de energia solar), disse que a proposta vai “penalizar economicamente esse consumidor”."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Escreva um parágrafo de até 60 palavras que explique a um leitor comum o que muda na conta de luz com a Tarifa Hora Certa. Sem as siglas MMGD, kWh e GW sem explicação.",
+   "Escreva o lide da matéria, com até 40 palavras, para o leitor do Bairro a bairro. O que entra no lide e o que fica para o segundo parágrafo?",
+   "A crítica da Absolar deve aparecer em citação direta (entre aspas) ou indireta? Escreva a frase, atribuída com nome, cargo e entidade, e diga por que escolheu essa forma."
+  ],
+  "base": "Aula 4: 3Q·CO·PQ, pirâmide invertida e teto de 40 palavras. Stancki, Entranhas da imprensa: precisão e clareza no gênero informativo. Aula 6: a escada da atribuição."
+ },
+ {
+  "id": "TX14",
+  "eixo": "texto",
+  "casoId": "ninho",
+  "caso": "Ninho do Urubu: o lide de uma decisão judicial",
+  "fonte": "Folha de S.Paulo, quarta-feira, 25/11/2026, capa e p. A46",
+  "contexto": [
+   "Na terça-feira, 24 de novembro, o Tribunal de Justiça do Rio de Janeiro condenou dois réus a oito anos de prisão em regime semiaberto pelo incêndio no Ninho do Urubu, o centro de treinamento do Flamengo, em fevereiro de 2019. Dez atletas das categorias de base, de 14 a 16 anos, morreram. O fogo começou num aparelho de ar-condicionado de um contêiner usado como dormitório improvisado.",
+   "Na primeira instância, em outubro de 2025, os sete acusados tinham sido absolvidos. A Promotoria recorreu, e a 3ª Câmara Criminal condenou Danilo da Silva Duarte e Wesley Gimenes, técnicos da NHJ, a empresa que instalou os módulos. Para a desembargadora Suimei Meira Cavalieri, os dois falharam nas atribuições técnicas ao permitir a instalação de uma estrutura inadequada.",
+   "Segundo a investigação, o alojamento tinha uma só porta de saída, janelas com grades fixas, nenhuma rota de fuga nem luz de emergência, e os painéis dos contêineres eram de material inflamável. O processo apontou que o centro de treinamento funcionava sem alvará, por falta do certificado do Corpo de Bombeiros; segundo a Promotoria, o local já tinha sido interditado e autuado, e em 2015, o Ministério Público tinha pedido a interdição dos alojamentos da base.",
+   "O advogado dos dois condenados, Yuri Sahione, disse ter recebido a decisão “com surpresa”, que vai recorrer e que os painéis não eram inflamáveis, segundo laudos técnicos. Darlei Pisetta, pai de uma das vítimas e representante da associação das famílias, disse que a condenação traz alento, mas que espera que alguém do Flamengo seja responsabilizado. O clube fez acordos de indenização com nove das dez famílias. A Folha deu o caso na capa e na p. A46."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Escreva o lide da notícia, com até 40 palavras, aplicando a grade 3Q·CO·PQ. Quem é o sujeito da frase: o tribunal, os réus ou as vítimas? Por quê?",
+   "Explique, em linguagem de leitor comum, o que significam “segunda instância”, “regime semiaberto” e “a Promotoria recorreu”, e onde essas explicações entram na matéria.",
+   "Em que parágrafo devem entrar a posição da defesa e a fala do pai de uma das vítimas? Justifique pela pirâmide invertida."
+  ],
+  "base": "Aula 4: 3Q·CO·PQ, pirâmide invertida e teto de 40 palavras. Stancki, Entranhas da imprensa: precisão e clareza no gênero informativo."
+ },
+ {
+  "id": "TX15",
+  "eixo": "texto",
+  "casoId": "casa-civil",
+  "caso": "Título com “afirmam aliados”",
+  "fonte": "Folha de S.Paulo, sábado, 28/11/2026, p. A6, e O Estado de S. Paulo, sábado, 28/11/2026, capa",
+  "contexto": [
+   "No sábado, 28 de novembro, os jornais trataram da montagem do novo ministério de Lula (PT), reeleito em outubro. O único nome anunciado oficialmente até então era o de Luiz Carlos Trabuco, para a Fazenda, confirmado na quinta-feira, 26.",
+   "A Folha publicou na p. A6: “Lula escolhe Camilo Santana, cotado para 2030, para chefiar Casa Civil, afirmam aliados”. O texto diz que a escolha foi contada “por aliados à Folha”, que o anúncio oficial “ainda não havia sido feito até a conclusão desta edição” e que, “segundo relatos”, Camilo já despachava diariamente com o presidente. Na capa, a chamada foi “Camilo para Casa Civil, dizem aliados”. Sobre Geraldo Alckmin, a Folha escreveu que a ida dele para o Ministério da Segurança Pública “é dada como certa no Planalto”.",
+   "O Estadão, no mesmo dia, deu na capa: “Lula 4 terá Trabuco, Alckmin e Camilo como núcleo duro”. No texto da capa, diz que Lula escolheu Camilo e que “deve anunciar nos próximos dias” Alckmin na Segurança Pública, informação atribuída à repórter Vera Rosa."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "O título da Folha termina com “afirmam aliados”. Por que a atribuição está no título, e não só no texto? Reescreva o título sem ela e diga o que o leitor perderia.",
+   "Escreva o lide da matéria, com até 40 palavras, deixando claro que a escolha ainda não foi anunciada oficialmente. Use a escada da atribuição.",
+   "Dois dias depois, o anúncio oficial sai. Como muda o lide da matéria seguinte? Escreva o novo lide."
+  ],
+  "base": "Aula 4: 3Q·CO·PQ e teto de 40 palavras. Aula 6: a escada da atribuição; o título diz o fato."
+ },
+ {
+  "id": "ED12",
+  "eixo": "edicao",
+  "casoId": "expectativa",
+  "caso": "Expectativa de vida: que infográfico?",
+  "fonte": "Folha de S.Paulo, sábado, 28/11/2026, p. A45, e O Estado de S. Paulo, sábado, 28/11/2026, p. A17",
+  "contexto": [
+   "O IBGE divulgou na sexta-feira, 27 de novembro, as Tábuas Completas de Mortalidade. Segundo o levantamento, a expectativa de vida ao nascer no Brasil chegou a 76,9 anos em 2025. No ano anterior era de 76,6 anos: o ganho foi de 3,1 meses. As tábuas servem, entre outras coisas, para calcular valores de aposentadoria do INSS.",
+   "Entre as mulheres, a expectativa passou de 79,9 para 80,1 anos: é a primeira vez que passa de 80. Entre os homens, foi de 73,3 para 73,5 anos. Em 1940, primeiro ano da série, a média brasileira era de 45,5 anos. Em 2020 e 2021, por causa da pandemia de Covid-19, o indicador caiu (74,8 e 72,8 anos) e só depois voltou a subir.",
+   "Outros números do mesmo estudo: um homem de 20 a 24 anos tem 4,1 vezes mais chance de morrer antes dos 25 do que uma mulher da mesma idade, e o IBGE liga essa diferença a causas externas, como homicídios e acidentes de trânsito. A mortalidade infantil ficou em 12 mortes por mil nascidos vivos (era 146,6 em 1940). Quem chegou aos 50 anos em 2025 pode esperar viver, em média, mais 31,1 anos. O Brasil ainda fica abaixo de países como Suíça (84,3) e Japão (84,1).",
+   "Os dois grandes jornais paulistas deram o mesmo estudo de formas diferentes. A Folha (capa e p. A45) destacou o total: “Expectativa de vida chega a 76,9 anos no Brasil”, com gráfico de 2020 a 2025. O Estadão (capa e p. A17) destacou as mulheres: “Expectativa de vida da mulher brasileira passa dos 80 anos”, com infográfico da série de 1940 a 2025, separando homens, mulheres e a média."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "A Folha fez um gráfico de 2020 a 2025; o Estadão, uma série de 1940 a 2025. O que cada recorte mostra e o que esconde? Qual escolheria para uma página impressa, e por quê?",
+   "Desenhe em palavras o infográfico que você faria: tipo de gráfico, título informativo, o que vai em cada eixo, cores, fonte e data. Como mostrar a queda da pandemia sem confundir o leitor?",
+   "No Jornal Vertical do Bairro a bairro, a página é estreita e alta, como um celular em pé. Como você adaptaria o gráfico para caber e continuar legível?"
+  ],
+  "base": "Aula 6: todo número tem dono e tem janela; o título diz o fato. Aula 7: diagramação no template do Jornal Vertical, grid e hierarquia visual."
+ },
+ {
+  "id": "ED13",
+  "eixo": "edicao",
+  "casoId": "tarifa-horaria",
+  "caso": "Tarifa Hora Certa: a infografia do relógio",
+  "fonte": "Folha de S.Paulo, quarta-feira, 25/11/2026, p. A23",
+  "contexto": [
+   "A Folha publicou na quarta-feira, 25 de novembro, que a Aneel (Agência Nacional de Energia Elétrica) propôs mudar a forma de cobrar a energia de parte dos consumidores. Hoje, casas e comércios ligados em baixa tensão pagam o mesmo preço por kWh (quilowatt-hora, a unidade que aparece na conta de luz) a qualquer hora do dia.",
+   "A proposta, chamada Tarifa Hora Certa, divide os dias úteis em três faixas: ponta (três horas seguidas no começo da noite, a mais cara, quando o consumo dispara e as usinas térmicas são ligadas), intermediária (uma hora antes e uma hora depois da ponta) e fora de ponta (o resto do dia e a madrugada, a mais barata). Seriam enquadrados automaticamente os consumidores que gastam 500 kWh por mês ou mais: cerca de 5,7 milhões de unidades, segundo a Aneel. Uma casa média gasta 170 kWh por mês. A transição iria de 2028, começando por quem gasta mais de 1.800 kWh, a 2031; quem fosse enquadrado poderia sair, mas não voltaria à tarifa comum, e sim a uma modalidade um pouco mais cara.",
+   "Já existe desde 2018 uma tarifa parecida, a tarifa branca, opcional: menos de 0,1% das unidades aderiu (69 mil). Segundo a Aneel, quem adere à tarifa por horário reduz a conta, em média, em 5%, e o desconto fora de ponta pode chegar a 23%.",
+   "A proposta também mira a geração solar feita em casas e comércios, chamada tecnicamente de MMGD (micro e minigeração distribuída): o consumidor produz energia com painéis no telhado, manda a sobra para a rede durante o dia e usa a rede à noite, abatendo o que produziu. A MMGD saltou de menos de 1 GW (gigawatt) em 2018 para quase 55 GW, perto de 20% da capacidade do país. Pela proposta, todo novo cliente com painel solar entraria obrigatoriamente na tarifa por horário, e a sobra do dia passaria a abater menos à noite (no exemplo do jornal, 1 kWh do dia abateria cerca de 0,6 kWh no pico). Barbara Rubim, presidente do conselho da Absolar (associação das empresas de energia solar), disse que a proposta vai “penalizar economicamente esse consumidor”."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "A matéria explica três faixas de preço ao longo do dia. Que infográfico mostra isso melhor do que o texto? Descreva o formato, o título, as cores e o que vai escrito em cada faixa.",
+   "O jornal não informa o horário exato da ponta (“geralmente no início da noite”). Como o infográfico deve tratar esse dado incerto sem inventar horários?",
+   "Que foto você faria para essa matéria em Campinas? Descreva o lugar, a pessoa e o momento, e escreva a legenda com nome, função e crédito."
+  ],
+  "base": "Aula 5: a foto como informação; pauta fotográfica. Aula 6: todo número tem dono e tem janela. Aula 7: hierarquia visual."
+ },
+ {
+  "id": "ED14",
+  "eixo": "edicao",
+  "casoId": "natal-postes",
+  "caso": "Decoração de Natal: quando a foto é a notícia",
+  "fonte": "Folha de S.Paulo, sábado, 28/11/2026, capa e p. A46",
+  "contexto": [
+   "Em novembro, os enfeites de Natal instalados nos postes de São Paulo (painéis com Papai Noel, anjos, guirlandas e árvores) viraram piada nas redes sociais. Internautas compararam as peças a trabalhos escolares impressos em casa; os painéis também foram instalados com o verso vazio, de modo que as figuras só podiam ser vistas de um lado.",
+   "Na sexta-feira, 27, o prefeito Ricardo Nunes (MDB) mandou trocar as peças pelas do ano passado. “As pessoas não gostaram. Eu também não gostei. A gente faz as coisas tentando acertar”, disse. Segundo a Prefeitura, os enfeites dos postes foram escolhidos num catálogo da Ilumina SP, a concessionária da iluminação pública, e a troca não terá custo extra porque a decoração de datas comemorativas está prevista no contrato de concessão. Nunes cancelou a presença no acendimento das luzes de Natal, na Sé. O secretário de Cultura, Totó Parente, disse que a crítica foi feita “em cima de uma decoração que não existia”.",
+   "A decoração natalina da cidade tem ainda dois contratos com institutos privados, separados dos enfeites dos postes. O Instituto Girassol recebeu R$ 6,1 milhões (o chamamento previa R$ 7 milhões) para pórticos de luz na ciclovia da avenida Paulista e uma passarela com atrações; segundo os jornais, o CNPJ do instituto está registrado num apartamento residencial no Jabaquara e a entidade não tem experiência comprovada em projetos desse porte. Procurado pelo Estadão, o instituto não se pronunciou; a Secretaria de Cultura disse à Folha que o instituto atua num endereço na Paulista. Outro contrato, de R$ 13,6 milhões, paga a árvore de 23 metros na sede da Prefeitura, uma pista de patinação no gelo e outras atrações no centro.",
+   "O vereador Toninho Vespoli (PSOL) levou uma representação ao Ministério Público, que a analisa na Promotoria do Patrimônio Público. A Prefeitura chamou as acusações de “infundadas” e disse que elas demonstram “má-fé”. Os dois jornais deram o caso na capa de sábado, 28; a Folha publicou foto dos enfeites nos postes da Paulista (Roberto Sungi/AtoPress/Folhapress) e, na página interna, foto de funcionários instalando a decoração na esquina das avenidas São João e Ipiranga (Rafaela Araújo/Folhapress, 25/11)."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Neste caso, a foto dos enfeites é a própria notícia. Por quê? Aplique o teste da legenda à foto da capa da Folha: o que ela precisa dizer que a imagem sozinha não diz?",
+   "A foto da capa é de agência (AtoPress), distribuída pela Folhapress. O que o crédito informa ao leitor, e que cuidados o jornal tem ao publicar foto que não foi feita pela própria equipe?",
+   "Se o caso fosse em Campinas e você tivesse só a capa e uma página, onde poria a foto, de que tamanho, e com que título? Escreva o título e a legenda."
+  ],
+  "base": "Aula 5: foto é informação, não ilustração. Aula 6: o teste da legenda; título, linha fina, olho e legenda, cada um com o seu teste. Aula 7: hierarquia visual."
+ },
+ {
+  "id": "ED15",
+  "eixo": "edicao",
+  "casoId": "capas-28",
+  "caso": "Duas capas, o mesmo sábado",
+  "fonte": "Folha de S.Paulo e O Estado de S. Paulo, sábado, 28/11/2026, capas",
+  "contexto": [
+   "No sábado, 28 de novembro, Folha e Estadão tinham praticamente as mesmas notícias à disposição. A Folha fez manchete com a economia: a equipe da Fazenda quer começar na semana seguinte a transição para o futuro ministro, Luiz Carlos Trabuco, e Lula disse que o governo “não pode gastar dinheiro à toa”, mas que não vai cortar benefícios dos mais pobres. Na mesma capa, o dólar fechando a R$ 5,52, com a maior queda semanal desde 2008, e chamadas menores para Camilo na Casa Civil, a decoração de Natal dos postes de São Paulo (com foto), a expectativa de vida e a suspensão das emendas de Flávio Bolsonaro.",
+   "O Estadão fez manchete com a política: “Lula 4 terá Trabuco, Alckmin e Camilo como núcleo duro”. A capa trouxe também a final da Libertadores (Palmeiras x Estudiantes, em Montevidéu, naquele dia), o número “R$ 5,51” em destaque, com a explicação “foi a cotação do dólar ao final do dia, ontem, queda de 3,97%”, a decoração de Natal (“A decoração de que nem o prefeito gostou”) e a chamada “Expectativa de vida da mulher brasileira passa dos 80 anos”.",
+   "As duas capas, portanto, puseram a decoração de Natal de São Paulo, um assunto municipal e de pouco dinheiro perto do Orçamento federal, ao lado da troca no comando da economia."
+  ],
+  "fatos": [],
+  "pergunta": [
+   "Uma escolheu a economia; a outra, a política. Que critério de noticiabilidade explica cada manchete? Qual você escolheria, e por quê?",
+   "Por que as duas capas deram espaço a um enfeite de Natal de São Paulo ao lado da troca no comando da economia? O que a foto acrescenta a essa escolha?",
+   "O Estadão destacou um número solto (“R$ 5,51”) com uma frase de explicação embaixo. Quando esse recurso funciona na capa, e o que ele precisa trazer para não enganar o leitor?",
+   "Monte a capa do Bairro a bairro desse sábado com três notícias da lista: qual seria a manchete, qual levaria foto e qual ficaria só como chamada?"
+  ],
+  "base": "Aula 7: diagramação e hierarquia visual. Aula 6: o título diz o fato; todo número tem dono e tem janela. Stancki, Entranhas da imprensa: notícia e reportagem."
  }
 ];
